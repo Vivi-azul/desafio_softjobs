@@ -16,8 +16,7 @@ app.listen(PORT, ()=>{
 })
 
 const logger = (req, res, next) => {
-  console.log(`
-📢 Nueva consulta:
+  console.log(`Nueva consulta:
 Método: ${req.method}
 Ruta: ${req.url}
 Fecha: ${new Date().toLocaleString()}
